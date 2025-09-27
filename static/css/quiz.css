@@ -1,0 +1,83 @@
+/* Tổng quan Body và Nền */
+body {
+    font-family: Arial, sans-serif;
+    /* Nền màu gradient tím/hồng */
+    background: linear-gradient(135deg, #a80077, #6610f2); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container chính (Khung trắng) */
+.quiz-container {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 600px; 
+}
+
+/* Số thứ tự câu hỏi (01) */
+.question-number {
+    font-size: 2em;
+    font-weight: bold;
+    color: #a80077; /* Màu hồng đậm */
+    margin-bottom: 5px;
+}
+
+/* Nội dung câu hỏi */
+.question-text {
+    font-size: 1.2em;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* Các tùy chọn (Thanh chọn) */
+.option-label {
+    display: block; 
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    position: relative;
+}
+
+/* Ẩn nút radio mặc định */
+.option-label input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Hiệu ứng khi được chọn (tạo thanh màu hồng) */
+.option-label:has(input[type="radio"]:checked) {
+    /* Áp dụng gradient cho toàn bộ label */
+    background: linear-gradient(90deg, #ff00c3, #a80077);
+    color: white;
+    box-shadow: 0 4px 10px rgba(168, 0, 119, 0.4);
+}
+
+/* Chữ tùy chọn khi được chọn */
+.option-label:has(input[type="radio"]:checked) .option-text {
+    color: white;
+    font-weight: bold;
+}
+
+/* Nút "Next" hoặc "Nộp bài" */
+.submit-button {
+    float: right; 
+    background: linear-gradient(90deg, #6610f2, #a80077); /* Gradient Tím */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 20px;
+    font-size: 1.1em;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(102, 16, 242, 0.4);
+}
